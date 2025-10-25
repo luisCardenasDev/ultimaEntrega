@@ -1,4 +1,4 @@
-import { mockInvoices } from "../apiFake/dataMock.js";
+
 
 /**
  * Initial application state
@@ -17,7 +17,7 @@ let state = {
   stateTable: {
     isOpen: true,
     isReadonly: false,
-    data: mockInvoices,
+    data: [],
   },
 };
 
